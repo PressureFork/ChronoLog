@@ -1,0 +1,2 @@
+# ChronoLog
+Time keeping app
